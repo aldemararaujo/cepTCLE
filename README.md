@@ -16,10 +16,15 @@ Use exclusivamente casos fictícios ou documentos previamente anonimizados, sem 
 
 ## Páginas públicas
 
-Este repositório foi escolhido para hospedar a documentação pública. A página oficial, o suporte, a política de privacidade e os termos de uso serão publicados após revisão de conteúdo.
+As páginas públicas de preparação para submissão estão disponíveis em GitHub Pages:
+
+- [Página oficial](https://aldemararaujo.github.io/cepTCLE/)
+- [Suporte](https://aldemararaujo.github.io/cepTCLE/suporte.html)
+- [Política de privacidade](https://aldemararaujo.github.io/cepTCLE/privacidade.html)
+- [Termos de uso](https://aldemararaujo.github.io/cepTCLE/termos.html)
 
 ## Suporte
 
-As Issues deste repositório destinam-se exclusivamente à comunicação de problemas técnicos não confidenciais. Não envie TCLEs reais, informações pessoais, dados de saúde ou outros materiais confidenciais para este repositório público. O canal privado de contato será publicado após confirmação.
+As Issues deste repositório destinam-se exclusivamente à comunicação de problemas técnicos não confidenciais. Não envie TCLEs reais, informações pessoais, dados de saúde ou outros materiais confidenciais para este repositório público. Para contato privado, consulte a página de suporte.
 
 Atualização: sexta-feira, 18/12/2026.
